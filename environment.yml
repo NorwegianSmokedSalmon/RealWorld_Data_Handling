@@ -1,0 +1,11 @@
+name: realworld-data
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - h5py
+  - matplotlib
+  - opencv
+  - pyyaml
